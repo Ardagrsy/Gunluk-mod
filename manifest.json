@@ -1,0 +1,17 @@
+{
+  "short_name": "Couple's Mood",
+  "name": "Couple's Mood Tracker",
+  "description": "A private application for a couple to share their daily moods, memories, and songs, fostering a closer connection.",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#1A1139",
+  "background_color": "#1A1139"
+}
